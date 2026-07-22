@@ -1,0 +1,21 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build/
+*/build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Additional IDE and compiler caches
+.kotlin/
+.vscode/
+.trae/
+.agents/
+
+# Build logs generated during debugging
+build_log.txt
+build_error*.txt
